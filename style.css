@@ -1,0 +1,546 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.tag {
+    color: #252B42;
+}
+
+.colr {
+    color: #000000;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+
+
+}
+
+.href {
+    color: #737373;
+}
+
+.href2 {
+    color: #737373;
+}
+
+.href3 {
+    color: #737373;
+}
+
+.href4 {
+    color: #737373;
+}
+
+.blasc {
+    color: #000000;
+}
+
+.build {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+}
+
+.menus {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.main {
+    background-image: url("./cover\ \(1\).png");
+    height: 710px;
+    width: 1448PX;
+
+
+    background-size: cover;
+}
+
+#bag {
+    padding: 104px;
+}
+
+#info {
+    font-size: 58px;
+    color: #252B42;
+}
+
+p {
+    font-size: 20px;
+
+
+
+}
+
+.margin {
+    padding: 10px;
+}
+
+#btn {
+    width: 185px;
+    height: 48px;
+    border-radius: 37px;
+    color: white;
+    font-size: 14px;
+}
+
+
+
+#lorem {
+    width: 154px;
+    height: 48px;
+    border-radius: 37px;
+    color: #00A0C1;
+    font-size: 14px;
+}
+
+#hero {
+    gap: 10px;
+}
+
+#btn:hover {
+    background-color: orange;
+}
+
+#lorem:hover {
+    background-color: chocolate;
+}
+
+.name {
+    text-align: center;
+    width: 330px;
+    height: 210px;
+    background-color: white;
+    gap: 50px;
+}
+
+.href {
+
+    font-size: 14px;
+}
+
+h3 {
+
+    font-size: 24px;
+}
+
+p {}
+
+.navbar2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.name {
+    width: 330px;
+    height: 210px;
+    box-shadow: 5px 5px 10px rgb(37, 31, 31);
+
+}
+
+.number {
+    font-size: 14px;
+}
+
+.pink {
+    font-size: 24px;
+}
+
+.name:hover {
+    background-color: blue;
+    color: white;
+}
+
+.wrap {
+
+    text-align: center;
+    padding-left: -140px;
+    background-color: #feffff;
+    padding: 82px;
+}
+
+.rayt {
+    width: 238px;
+    height: 205px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    padding: 35px;
+
+
+}
+
+.clon {
+    width: 241px;
+    height: 205px;
+    text-align: center;
+    background-color: white;
+
+    padding: 39px;
+}
+
+.novmenyu {
+    width: 230px;
+    height: 205px;
+    text-align: center;
+    background-color: #fff;
+
+    padding: 30px;
+}
+
+.menyu {
+    width: 240px;
+    height: 205px;
+    text-align: center;
+    background-color: #fff;
+
+    padding: 30px;
+}
+
+.cey {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: #fff;
+    padding: 82px;
+
+    gap: 40px;
+}
+
+.rayt:hover {
+    box-shadow: 3px 3px 5px rgb(94, 92, 92);
+}
+
+.clon:hover {
+    box-shadow: 3px 3px 5px rgb(94, 92, 92);
+
+}
+
+.novmenyu:hover {
+    box-shadow: 3px 3px 5px rgb(94, 92, 92);
+}
+
+.menyu:hover {
+    box-shadow: 3px 3px 5px rgb(94, 92, 92);
+}
+
+.boy {
+    text-align: center;
+    padding-left: -140px;
+    background-color: #feffff;
+    padding: 82px;
+    padding-right: 30px;
+
+}
+
+h4 {
+
+    font-size: 16px;
+}
+
+.one {
+    size: 14px;
+}
+
+.boy2 {
+    width: 1050px;
+    height: 197px;
+
+}
+
+.hdr {
+    display: flex;
+    padding-left: 150px;
+    gap: 34px;
+    padding-bottom: 70px;
+}
+
+.video {
+    display: flex;
+    gap: 120px;
+    padding: 150px;
+}
+
+.quysk {
+    gap: 40px;
+}
+
+.text {
+    text-align: center;
+
+
+    padding: 150px;
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    padding: 100px;
+}
+
+.enter {
+    width: 1050px;
+    height: 124px;
+    background-color: #16697A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 240px;
+
+
+
+}
+
+.input {
+    width: 450px;
+    height: 58px;
+    align-items: end;
+}
+
+.cover {
+    align-items: center;
+    justify-content: center;
+    padding-left: 200px;
+}
+
+.contaus {
+    padding: 180px;
+    background-color: #F3F3F3;
+}
+
+.card1 {
+    padding: 180px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.harf {
+    text-align: center;
+}
+
+.spaces {
+    width: 327px;
+
+    height: 333px;
+    background-color: rgb(255, 255, 255);
+    padding: 34px;
+    text-align: center;
+    gap: 10px;
+}
+
+.sunny {
+    width: 328px;
+    height: 333px;
+    background-color: rgb(255, 255, 255);
+    padding: 34px;
+    text-align: center;
+}
+
+.edit {
+    width: 329px;
+    height: 333px;
+    padding: 34px;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    text-align: center;
+}
+
+.file {
+    padding: 15px;
+}
+
+.run {
+    padding: 15px;
+}
+
+.outline {
+    padding: 15px;
+}
+
+
+
+button {
+    width: 160px;
+    height: 44px;
+    border: 1px solid orange;
+}
+
+.spaces:hover {
+    background-color: #252B42;
+    color: white;
+}
+
+.sunny:hover {
+    background-color: #252B42;
+    color: white;
+}
+
+.edit:hover {
+    background-color: #252B42;
+    color: white;
+}
+
+
+input {
+    width: 1050px;
+    height: 50px;
+    gap: 10px;
+}
+
+.started {
+    justify-content: center;
+    text-align: center;
+    padding: 100px;
+}
+
+.cloudy {
+    padding: 2dvh;
+}
+
+.shift {
+    padding: 20px;
+}
+
+.shift2 {
+    padding: 20px;
+}
+
+.shift3 {
+    padding: 20px;
+}
+
+.shift4 {
+    padding: 20px;
+}
+
+.game {
+    width: 1050px;
+    height: 156px;
+    border: 1px solid orange;
+}
+
+input {
+    outline: none;
+}
+
+input:valid {
+    border: 1px solid rgb(179, 245, 192);
+}
+
+input:invalid {
+    border: 1px solid red;
+}
+
+.foot {
+    background-color: #16697A;
+    width: 1440px;
+    height: 307px;
+    display: flex;
+    gap: 78px;
+    justify-content: center;
+    text-align: center;
+    padding: 100px;
+}
+
+a {
+    font-size: 14px;
+    color: white;
+}
+
+.fixed {
+    font-size: 16px;
+    color: #fff;
+}
+
+.fixed2 {
+    font-size: 16px;
+    color: #fff;
+}
+
+.fixed3 {
+    font-size: 16px;
+    color: #fff;
+}
+
+.fixed4 {
+    font-size: 16px;
+    color: #fff;
+}
+
+.fixed5 {
+    font-size: 16px;
+    color: #fff;
+}
+
+.navbar-fixed {
+    display: flex;
+}
+
+.detail {
+    display: flex;
+
+}
+
+.parts {
+    display: flex;
+}
+
+.import {
+    gap: 60px;
+}
+
+h6 {
+    color: #fff;
+}
+
+.wrapper7 {
+    justify-content: center;
+    text-align: center;
+    margin-right: 70px;
+    padding: 150px;
+}
+
+.vector {
+    background-color: orange;
+    color: #fff;
+}
+
+.wrapper9 {
+    width: 1440px;
+    height: 68px;
+}
+
+.hour {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about {
+    gap: 40px;
+    padding: 7px;
+}
+
+.about2 {
+    color: #737373;
+    text-align: center;
+}
